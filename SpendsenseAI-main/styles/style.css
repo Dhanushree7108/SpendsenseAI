@@ -1,0 +1,166 @@
+/* -----------------------------
+Google Font
+------------------------------ */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* -----------------------------
+Hide Streamlit Default Elements
+------------------------------ */
+
+#MainMenu {
+    visibility: hidden;
+}
+
+footer {
+    visibility: hidden;
+}
+
+header {
+    visibility: hidden;
+}
+
+/* -----------------------------
+Main Background
+------------------------------ */
+
+.stApp{
+    background:#f5f7fb;
+}
+
+/* -----------------------------
+Title
+------------------------------ */
+
+.title{
+    text-align:center;
+    padding:20px;
+}
+
+.title h1{
+    font-size:48px;
+    color:#1f2937;
+    margin-bottom:5px;
+}
+
+.title p{
+    color:#6b7280;
+    font-size:18px;
+}
+
+/* -----------------------------
+Buttons
+------------------------------ */
+
+.stButton>button{
+
+    width:100%;
+
+    border-radius:12px;
+
+    height:55px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    border:none;
+
+    transition:0.3s;
+}
+
+.stButton>button:hover{
+
+    background:#1d4ed8;
+
+    transform:scale(1.02);
+
+}
+
+/* -----------------------------
+Uploader
+------------------------------ */
+
+[data-testid="stFileUploader"]{
+
+    border:2px dashed #3b82f6;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    background:white;
+
+}
+
+/* -----------------------------
+Metrics
+------------------------------ */
+
+[data-testid="metric-container"]{
+
+    background:white;
+
+    padding:18px;
+
+    border-radius:15px;
+
+    box-shadow:0px 4px 12px rgba(0,0,0,.08);
+
+}
+
+/* -----------------------------
+Table
+------------------------------ */
+
+[data-testid="stDataFrame"]{
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+}
+
+/* -----------------------------
+Charts
+------------------------------ */
+
+.js-plotly-plot{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:10px;
+
+    box-shadow:0px 4px 12px rgba(0,0,0,.08);
+
+}
+
+/* -----------------------------
+Info Box
+------------------------------ */
+
+.stAlert{
+
+    border-radius:15px;
+
+}
+
+/* -----------------------------
+Sidebar
+------------------------------ */
+
+section[data-testid="stSidebar"]{
+
+    display:none;
+
+}

@@ -1,0 +1,11 @@
+streamlit
+pandas
+plotly
+opencv-python
+pillow
+numpy
+groq
+python-dotenv
+easyocr
+torch
+torchvision
